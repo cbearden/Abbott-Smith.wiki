@@ -4,6 +4,6 @@ Chuck Bearden: marking up page 454
 
 Daniel Owens: words that occur 100+ times in the NT
 
-Dardo Sordi: marking up page 9
+Dardo Sordi: marking up page 10
 
 Emma Young: 
