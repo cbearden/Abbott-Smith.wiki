@@ -2,7 +2,7 @@ This page is where contributors identify which pages they are currently working 
 
 Chuck Bearden: marking up page 454
 
-Daniel Owens: words that occur 100+ times in the NT
+Daniel Owens: marking up page 74
 
 Dardo Sordi: marking up page 10
 
