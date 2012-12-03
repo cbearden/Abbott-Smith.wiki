@@ -4,7 +4,7 @@ Chuck Bearden: marking up page 454
 
 Daniel Owens: marking up page 84-86
 
-Dardo Sordi: marking up page 13
+Dardo Sordi: marking up page 16
 
 Patrick Narkinsky: 
 
