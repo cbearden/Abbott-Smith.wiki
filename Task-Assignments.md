@@ -2,7 +2,7 @@ This page is where contributors identify which pages they are currently working 
 
 Chuck Bearden: marking up page 454
 
-Daniel Owens: marking up page 84-86
+Daniel Owens: marking up page 88-97
 
 Dardo Sordi: marking up page 16
 
