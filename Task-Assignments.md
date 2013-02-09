@@ -6,6 +6,8 @@ Daniel Owens: marking up page 88-97
 
 Dardo Sordi: marking up page 16
 
+Louis Sorenson: 
+
 Patrick Narkinsky: 
 
 Emma Young: 
