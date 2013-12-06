@@ -1,13 +1,10 @@
-This page is where contributors identify which pages they are currently working on in Abbott-Smith. This is to avoid duplication of efforts. 
+This page is where we keep track of tasks to be completed. 
 
-Chuck Bearden: marking up page 454
+Dardo:
+* Indentation
+* sense numbers
+* foreign text
 
-Daniel Owens: marking up page 127-92
-
-Dardo Sordi: marking up page 16
-
-Louis Sorenson: 
-
-Patrick Narkinsky: 
-
-Emma Young: 
+Daniel:
+* markup of <derivation> and <septuagint>
+* script to convert Hebrew Strong's numbers into Hebrew text
