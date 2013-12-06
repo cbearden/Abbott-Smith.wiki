@@ -10,3 +10,7 @@ Daniel:
 * script to convert Hebrew Strong's numbers into Hebrew text
 
 Still to decide on: @n vs. @lemma and @osisID vs. third option?
+
+Items to look out for in manual editing: 
+* foreign elements that are not tagged
+* untagged italic text, esp. glosses
