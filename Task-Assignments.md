@@ -1,12 +1,12 @@
 We are currently editing the main file ([abbott-smith.tei.xml](https://github.com/translatable-exegetical-tools/Abbott-Smith/blob/master/abbott-smith.tei.xml)). Please sync your changes as you make them.
 
 Editing tasks: 
-* Add frequency data (see [word_list.md](https://github.com/translatable-exegetical-tools/Abbott-Smith/blob/master/word_list.md)).
-* Correct order of entries (should match [Abbott-Smith](https://github.com/translatable-exegetical-tools/Abbott-Smith/blob/master/manualgreeklexic00abborich.pdf))
-* Check for missing entries.
-* Check for untagged foreign elements
+* Add frequency data (if an entry is missing this, refer to [word_list.md](https://github.com/translatable-exegetical-tools/Abbott-Smith/blob/master/word_list.md)).
+* Check for the correct order of entries (should match [Abbott-Smith](https://github.com/translatable-exegetical-tools/Abbott-Smith/blob/master/manualgreeklexic00abborich.pdf)).
+* Check for missing entries (again, in [Abbott-Smith](https://github.com/translatable-exegetical-tools/Abbott-Smith/blob/master/manualgreeklexic00abborich.pdf)).
+* Check for untagged foreign elements.
 * Check for untagged italic text, esp. glosses.
-* Check for any miss-spellings.
+* Check for any typos from the OCR.
 
 When you complete a page, add your initials to the comment at the previous page break element <pb>. For example, see on p. 97: 
     <pb n="97" /> <!-- typed="DSAW" checked="DCO" -->
